@@ -192,7 +192,8 @@
   .sold { width: 100%; max-width: 1000px; display: flex; flex-direction: column; gap: 24px; color: var(--pink); }
   .sold h2 { font-size: 24px; font-weight: 800; line-height: 1; text-transform: uppercase; }
   .sold-grid { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; align-items: start; }
-  .sold-grid img { width: 100%; height: auto; border-radius: 8px; }
+  /* Felles format (som de nye 907x2000-bildene); lengre bilder kuttes litt likt oppe og nede */
+  .sold-grid img { width: 100%; aspect-ratio: 907 / 2000; object-fit: cover; border-radius: 8px; }
   .sold-grid p { margin-top: 8px; font-size: 16px; }
 
   /* Footer */
