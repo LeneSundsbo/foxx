@@ -188,6 +188,13 @@
   }
   .about .card { gap: 64px; }
 
+  /* Solgte verk: liten, nedtonet oversikt — 2 i bredden på mobil, 4 på desktop */
+  .sold { width: 100%; max-width: 1000px; display: flex; flex-direction: column; gap: 24px; color: var(--pink); }
+  .sold h2 { font-size: 24px; font-weight: 800; line-height: 1; text-transform: uppercase; }
+  .sold-grid { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .sold-grid img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; border-radius: 8px; }
+  .sold-grid p { margin-top: 8px; font-size: 16px; }
+
   /* Footer */
   .footer-logo {
     font-size: 24px;
@@ -259,6 +266,8 @@
     .artwork-row.text-first .artwork-textcol { align-items: flex-start; }
     .artwork-row.text-first .artwork-image { position: relative; z-index: 1; }
 
+    .sold-grid { grid-template-columns: repeat(4, 1fr); }
+
     .about { flex-direction: row; gap: 8px; }
     .about .card { flex: 1 0 0; max-width: 600px; align-self: stretch; }
   }
@@ -277,12 +286,12 @@
     </header>
 
     <section class="artwork-row">
-      <div class="artwork-image"><a class="zoom" href="images/highres/alter-ego-4.webp"><img src="images/lowres/alter-ego-4.webp" alt="Alter ego, akvarell og digital tegning"></a></div>
+      <div class="artwork-image"><a class="zoom" href="images/highres/alter-ego-6.webp"><img src="images/lowres/alter-ego-6.webp" alt="Alter ego, akvarell og digital tegning"></a></div>
       <div class="artwork-textcol">
         <div class="artwork-textbox">
           <h2>Alter ego</h2>
           <div class="artwork-desc">
-            <p>Akvarell og digital tegning. Mål før innramming er ca. 45 x 100 cm. Dette verket er ferdig innrammet, og henger nå utstilt i Eidsvåg</p>
+            <p>Akvarell og digital tegning. Mål før innramming er ca. 45 x 100 cm. Dette verket er ferdig innrammet.</p>
             <p class="price">6 000,-</p>
           </div>
         </div>
@@ -357,6 +366,17 @@
         <h2>Lene Sundsbø</h2>
         <p>lene @ stilongs.com<br>906 00 980<br>LinkedIn: <a href="https://www.linkedin.com/in/lene-sundsbo/" target="_blank" rel="noopener">Lene Sundsbø</a><br>Instagram: <a href="https://www.instagram.com/the.designsurgeon/?igsh=Z2szOXc1NWVocWN4&utm" target="_blank" rel="noopener">the.designsurgeon</a></p>
       </div>
+    </section>
+
+    <section class="sold">
+      <h2>Solgt</h2>
+      <ul class="sold-grid">
+        <!-- shortcut: alter-ego-4 duplisert x4 som plassholder til ekte solgte verk finnes -->
+        <li><a class="zoom" href="images/highres/alter-ego-4.webp"><img src="images/lowres/alter-ego-4.webp" alt="Alter ego, akvarell og digital tegning" loading="lazy"></a><p>Alter ego</p></li>
+        <li><a class="zoom" href="images/highres/alter-ego-4.webp"><img src="images/lowres/alter-ego-4.webp" alt="Alter ego, akvarell og digital tegning" loading="lazy"></a><p>Alter ego</p></li>
+        <li><a class="zoom" href="images/highres/alter-ego-4.webp"><img src="images/lowres/alter-ego-4.webp" alt="Alter ego, akvarell og digital tegning" loading="lazy"></a><p>Alter ego</p></li>
+        <li><a class="zoom" href="images/highres/alter-ego-4.webp"><img src="images/lowres/alter-ego-4.webp" alt="Alter ego, akvarell og digital tegning" loading="lazy"></a><p>Alter ego</p></li>
+      </ul>
     </section>
 
     <p class="footer-logo">FOXX</p>
